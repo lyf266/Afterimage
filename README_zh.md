@@ -13,6 +13,24 @@
 
 ---
 
+## 📸 运行截图
+
+日常真实使用输出：
+
+**`afterimage analyze`** — 会话聚类、专注指标与 AI 复盘报告：
+
+![afterimage analyze](assets/screenshots/analyze.png)
+
+**`afterimage today` / `afterimage week`** — 每日时间简报、类别分布与 24 小时活跃时段：
+
+![afterimage today 与 week](assets/screenshots/today-week.png)
+
+**周度全景图** — 基于本地数据库生成的精力分配全景：
+
+![周度精力分配全景图](assets/screenshots/weekly-overview.png)
+
+---
+
 ## 🌟 核心架构与设计哲学
 
 ```mermaid

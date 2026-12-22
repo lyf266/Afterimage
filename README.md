@@ -13,6 +13,24 @@
 
 ---
 
+## 📸 Screenshots
+
+Real output from daily use:
+
+**`afterimage analyze`** — session clustering, focus metrics, and the AI retrospective report:
+
+![afterimage analyze](assets/screenshots/analyze.png)
+
+**`afterimage today` / `afterimage week`** — daily time breakdown, category distribution, and hourly activity:
+
+![afterimage today and week](assets/screenshots/today-week.png)
+
+**Weekly overview** — energy allocation panorama generated from the local database:
+
+![Weekly energy allocation overview](assets/screenshots/weekly-overview.png)
+
+---
+
 ## 🌟 Core Architecture & Capabilities
 
 ```mermaid
